@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "seasonId": 2026,
-  "fetchedAt": "2026-11-28T00:55:22.976Z",
+  "fetchedAt": "2026-11-28T23:11:42.088Z",
   "league": {
     "id": 1295435853,
     "name": "Bangin’ Trash Can Dynasty League",
@@ -28845,7 +28845,7 @@
       "id": 34973,
       "name": "Tyler Mahle",
       "positionId": 1,
-      "proTeamId": 0,
+      "proTeamId": 15,
       "eligibleSlots": [
         13,
         14,

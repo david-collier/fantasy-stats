@@ -53029,8 +53029,8 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Mahle",
-                  "lastNewsDate": 1791430797000,
-                  "proTeamId": 0,
+                  "lastNewsDate": 1795886145000,
+                  "proTeamId": 15,
                   "stats": [
                     {
                       "id": "05null",
@@ -53087,7 +53087,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 2
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -67202,7 +67202,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Morejon",
-                  "lastNewsDate": 1794934535000,
+                  "lastNewsDate": 1795903641000,
                   "proTeamId": 0,
                   "stats": [
                     {
@@ -67903,7 +67903,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Martinez",
-                  "lastNewsDate": 1793366657000,
+                  "lastNewsDate": 1795899378000,
                   "proTeamId": 0,
                   "stats": [
                     {
@@ -136079,7 +136079,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Mahle",
-                "lastNewsDate": 1791430797000,
+                "lastNewsDate": 1795886145000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -136205,7 +136205,7 @@
                     "starterStatus": "PROBABLE"
                   }
                 },
-                "proTeamId": 0,
+                "proTeamId": 15,
                 "starterStatusByProGame": {
                   "401814734": "PROBABLE",
                   "401814795": "PROBABLE",
@@ -136619,7 +136619,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 2
               },
               "ratings": {
                 "0": {
@@ -255729,7 +255729,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Martinez",
-                "lastNewsDate": 1793366657000,
+                "lastNewsDate": 1795899378000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -257847,7 +257847,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Morejon",
-                "lastNewsDate": 1794934535000,
+                "lastNewsDate": 1795903641000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
