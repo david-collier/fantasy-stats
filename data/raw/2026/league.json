@@ -62665,7 +62665,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Sandoval",
                   "lastNewsDate": 1795656934000,
-                  "proTeamId": 0,
+                  "proTeamId": 27,
                   "stats": [
                     {
                       "id": "05null",
@@ -62722,7 +62722,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 2
                 },
                 "rosterLocked": false,
                 "status": "FREEAGENT",
@@ -63064,7 +63064,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Arraez",
-                  "lastNewsDate": 1790618395000,
+                  "lastNewsDate": 1795989388000,
                   "proTeamId": 0,
                   "stats": [
                     {
@@ -67509,7 +67509,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Chisholm Jr.",
                   "lastNewsDate": 1795814172000,
-                  "proTeamId": 0,
+                  "proTeamId": 14,
                   "stats": [
                     {
                       "id": "05null",
@@ -67564,7 +67564,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 1
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -68756,7 +68756,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Imanaga",
-                  "lastNewsDate": 1790135660000,
+                  "lastNewsDate": 1795964130000,
                   "proTeamId": 0,
                   "stats": [
                     {
@@ -158165,7 +158165,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Imanaga",
-                "lastNewsDate": 1790135660000,
+                "lastNewsDate": 1795964130000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -242000,7 +242000,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Arraez",
-                "lastNewsDate": 1790618395000,
+                "lastNewsDate": 1795989388000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -252112,7 +252112,7 @@
                   "percentStarted": 48.59
                 },
                 "proGamePlayerDetail": {},
-                "proTeamId": 0,
+                "proTeamId": 14,
                 "seasonOutlook": "Chisholm and Yankee Stadium represented the perfect marriage, as his first full season in pinstripes saw him pull a career-high 53.3% of batted balls and hit 33.2% in the air (his second-highest single year rate), resulting in his first 30/30 campaign. It did, however, cost him in batting average, as his .242 was his full-season worst, putting more emphasis on his need to steal bases to make up the difference for fantasy. Chisholm's declining speed metrics, and the groin issue that made him more conservative on the basepaths around midseason, raise slight concerns, but he's still one of the better early-round picks you'll find for rotisserie formats. Improving patience over the past two seasons also helps his points-league value, where he's worth a look, albeit one or two rounds later.",
                 "starterStatusByProGame": {},
                 "stats": [
@@ -252500,7 +252500,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 1
               },
               "ratings": {
                 "0": {
