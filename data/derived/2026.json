@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "seasonId": 2026,
-  "fetchedAt": "2026-11-28T23:11:42.088Z",
+  "fetchedAt": "2026-11-29T04:55:47.695Z",
   "league": {
     "id": 1295435853,
     "name": "Bangin’ Trash Can Dynasty League",
@@ -28009,7 +28009,7 @@
       "id": 33773,
       "name": "Foster Griffin",
       "positionId": 1,
-      "proTeamId": 0,
+      "proTeamId": 5,
       "eligibleSlots": [
         13,
         14,

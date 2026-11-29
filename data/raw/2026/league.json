@@ -58366,7 +58366,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Vesia",
-                  "lastNewsDate": 1787247025000,
+                  "lastNewsDate": 1795905153000,
                   "proTeamId": 0,
                   "stats": [
                     {
@@ -72117,7 +72117,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Benge",
-                  "lastNewsDate": 1790458474000,
+                  "lastNewsDate": 1795907326000,
                   "proTeamId": 21,
                   "stats": [
                     {
@@ -78943,7 +78943,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Griffin",
                   "lastNewsDate": 1795650469000,
-                  "proTeamId": 0,
+                  "proTeamId": 5,
                   "stats": [
                     {
                       "id": "05null",
@@ -79000,7 +79000,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 1
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -120823,7 +120823,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Benge",
-                "lastNewsDate": 1790458474000,
+                "lastNewsDate": 1795907326000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -154573,7 +154573,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Vesia",
-                "lastNewsDate": 1787247025000,
+                "lastNewsDate": 1795905153000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -225841,7 +225841,7 @@
                     "starterStatus": "PROBABLE"
                   }
                 },
-                "proTeamId": 0,
+                "proTeamId": 5,
                 "starterStatusByProGame": {
                   "401814740": "PROBABLE",
                   "401814814": "PROBABLE",
@@ -226174,7 +226174,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 1
               },
               "ratings": {
                 "0": {
