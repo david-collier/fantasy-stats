@@ -52129,7 +52129,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Tatis Jr.",
-                  "lastNewsDate": 1790526879000,
+                  "lastNewsDate": 1796007666000,
                   "proTeamId": 25,
                   "stats": [
                     {
@@ -54124,7 +54124,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "King",
-                  "lastNewsDate": 1793281657000,
+                  "lastNewsDate": 1796005693000,
                   "proTeamId": 0,
                   "stats": [
                     {
@@ -67203,7 +67203,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Morejon",
                   "lastNewsDate": 1795903641000,
-                  "proTeamId": 0,
+                  "proTeamId": 14,
                   "stats": [
                     {
                       "id": "05null",
@@ -67261,7 +67261,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 1
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -69363,7 +69363,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Burleson",
-                  "lastNewsDate": 1790524852000,
+                  "lastNewsDate": 1796006709000,
                   "proTeamId": 24,
                   "stats": [
                     {
@@ -73360,7 +73360,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Suzuki",
-                  "lastNewsDate": 1794944566000,
+                  "lastNewsDate": 1796005387000,
                   "proTeamId": 0,
                   "stats": [
                     {
@@ -130385,7 +130385,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Tatis Jr.",
-                "lastNewsDate": 1790526879000,
+                "lastNewsDate": 1796007666000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -131881,7 +131881,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "King",
-                "lastNewsDate": 1793281657000,
+                "lastNewsDate": 1796005693000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -142821,7 +142821,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Abreu",
-                "lastNewsDate": 1790316844000,
+                "lastNewsDate": 1796006129000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -160229,7 +160229,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Burleson",
-                "lastNewsDate": 1790524852000,
+                "lastNewsDate": 1796006709000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -188105,7 +188105,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Suzuki",
-                "lastNewsDate": 1794944566000,
+                "lastNewsDate": 1796005387000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -257856,7 +257856,7 @@
                   "percentStarted": 21.11
                 },
                 "proGamePlayerDetail": {},
-                "proTeamId": 0,
+                "proTeamId": 14,
                 "starterStatusByProGame": {},
                 "stats": [
                   {
@@ -258255,7 +258255,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 1
               },
               "ratings": {
                 "0": {
