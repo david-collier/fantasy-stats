@@ -58367,7 +58367,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Vesia",
                   "lastNewsDate": 1795905153000,
-                  "proTeamId": 0,
+                  "proTeamId": 21,
                   "stats": [
                     {
                       "id": "05null",
@@ -58424,7 +58424,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 2
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -67904,7 +67904,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Martinez",
                   "lastNewsDate": 1795899378000,
-                  "proTeamId": 0,
+                  "proTeamId": 4,
                   "stats": [
                     {
                       "id": "05null",
@@ -67961,7 +67961,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 1
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -70057,7 +70057,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Rasmussen",
-                  "lastNewsDate": 1793487568000,
+                  "lastNewsDate": 1796065917000,
                   "proTeamId": 30,
                   "stats": [
                     {
@@ -75058,7 +75058,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Holmes",
-                  "lastNewsDate": 1793282781000,
+                  "lastNewsDate": 1796073630000,
                   "proTeamId": 16,
                   "stats": [
                     {
@@ -76109,7 +76109,7 @@
                   "injured": true,
                   "injuryStatus": "OUT",
                   "lastName": "Varsho",
-                  "lastNewsDate": 1790795990000,
+                  "lastNewsDate": 1796074888000,
                   "proTeamId": 0,
                   "stats": [
                     {
@@ -76704,7 +76704,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Torres",
-                  "lastNewsDate": 1790432830000,
+                  "lastNewsDate": 1796078869000,
                   "proTeamId": 0,
                   "stats": [
                     {
@@ -76898,7 +76898,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Bradley",
-                  "lastNewsDate": 1790141322000,
+                  "lastNewsDate": 1796067384000,
                   "proTeamId": 0,
                   "stats": [
                     {
@@ -80683,7 +80683,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Boyd",
-                  "lastNewsDate": 1793283077000,
+                  "lastNewsDate": 1796075483000,
                   "proTeamId": 0,
                   "stats": [
                     {
@@ -83715,7 +83715,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Springs",
-                  "lastNewsDate": 1793386626000,
+                  "lastNewsDate": 1796098594000,
                   "proTeamId": 0,
                   "stats": [
                     {
@@ -104165,7 +104165,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Springs",
-                "lastNewsDate": 1793386626000,
+                "lastNewsDate": 1796098594000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -142830,7 +142830,7 @@
                   "percentStarted": 32.99
                 },
                 "proGamePlayerDetail": {},
-                "proTeamId": 18,
+                "proTeamId": 25,
                 "seasonOutlook": "Abreu joined the Triple-Digit Club for the third straight season, reaching 100 strikeouts yet again, with only Cade Smith and Mason Miller achieving the milestone twice over that span. Abreu spent most of the season setting up Josh Hader, recording 25 holds, but he was pressed into closing in mid-August and delivered seven saves in eight chances. Curiously, he posted a 4.24 ERA and 1.53 WHIP during that stretch, but it was fueled by an uncharacteristically high .442 BABIP, over 60 points higher than the mark he posted the previous two seasons. It is not clear if Hader will be ready to start the season, which will drive up Abreu's price. Abreu sits atop the list of closers-in-waiting with the ability to protect ratios while contributing to strikeouts.",
                 "starterStatusByProGame": {},
                 "stats": [
@@ -143230,7 +143230,7 @@
                     }
                   }
                 ],
-                "universeId": 1
+                "universeId": 2
               },
               "ratings": {
                 "0": {
@@ -154582,7 +154582,7 @@
                   "percentStarted": 7.68
                 },
                 "proGamePlayerDetail": {},
-                "proTeamId": 0,
+                "proTeamId": 21,
                 "starterStatusByProGame": {},
                 "stats": [
                   {
@@ -155026,7 +155026,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 2
               },
               "ratings": {
                 "0": {
@@ -163035,7 +163035,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Rasmussen",
-                "lastNewsDate": 1793487568000,
+                "lastNewsDate": 1796065917000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -178505,7 +178505,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Boyd",
-                "lastNewsDate": 1793283077000,
+                "lastNewsDate": 1796075483000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -194785,7 +194785,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Holmes",
-                "lastNewsDate": 1793282781000,
+                "lastNewsDate": 1796073630000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -207042,7 +207042,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Torres",
-                "lastNewsDate": 1790432830000,
+                "lastNewsDate": 1796078869000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -208013,7 +208013,7 @@
                 "injured": true,
                 "injuryStatus": "OUT",
                 "lastName": "Varsho",
-                "lastNewsDate": 1790795990000,
+                "lastNewsDate": 1796074888000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -209573,7 +209573,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Bradley",
-                "lastNewsDate": 1790141322000,
+                "lastNewsDate": 1796067384000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -255863,7 +255863,7 @@
                     "starterStatus": "PROBABLE"
                   }
                 },
-                "proTeamId": 0,
+                "proTeamId": 4,
                 "starterStatusByProGame": {
                   "401814745": "PROBABLE",
                   "401814820": "PROBABLE",
@@ -256328,7 +256328,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 1
               },
               "ratings": {
                 "0": {

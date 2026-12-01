@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "seasonId": 2026,
-  "fetchedAt": "2026-11-30T17:58:23.459Z",
+  "fetchedAt": "2026-12-01T08:23:38.317Z",
   "league": {
     "id": 1295435853,
     "name": "Bangin’ Trash Can Dynasty League",
@@ -27305,7 +27305,7 @@
       "id": 33372,
       "name": "Nick Martinez",
       "positionId": 1,
-      "proTeamId": 0,
+      "proTeamId": 4,
       "eligibleSlots": [
         13,
         14,
@@ -32547,7 +32547,7 @@
       "id": 41208,
       "name": "Bryan Abreu",
       "positionId": 11,
-      "proTeamId": 18,
+      "proTeamId": 25,
       "eligibleSlots": [
         13,
         15,
@@ -35451,7 +35451,7 @@
       "id": 42622,
       "name": "Alex Vesia",
       "positionId": 11,
-      "proTeamId": 0,
+      "proTeamId": 21,
       "eligibleSlots": [
         13,
         15,
