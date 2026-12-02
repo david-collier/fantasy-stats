@@ -54125,7 +54125,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "King",
                   "lastNewsDate": 1796005693000,
-                  "proTeamId": 0,
+                  "proTeamId": 25,
                   "stats": [
                     {
                       "id": "05null",
@@ -54182,7 +54182,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 2
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -54520,7 +54520,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Jansen",
                   "lastNewsDate": 1796016959000,
-                  "proTeamId": 0,
+                  "proTeamId": 26,
                   "stats": [
                     {
                       "id": "05null",
@@ -54578,7 +54578,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 2
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -63065,7 +63065,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Arraez",
                   "lastNewsDate": 1795989388000,
-                  "proTeamId": 0,
+                  "proTeamId": 10,
                   "stats": [
                     {
                       "id": "05null",
@@ -63121,7 +63121,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 1
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -67604,7 +67604,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Miller",
-                  "lastNewsDate": 1791406411000,
+                  "lastNewsDate": 1796138522000,
                   "proTeamId": 25,
                   "stats": [
                     {
@@ -68757,7 +68757,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Imanaga",
                   "lastNewsDate": 1795964130000,
-                  "proTeamId": 0,
+                  "proTeamId": 13,
                   "stats": [
                     {
                       "id": "05null",
@@ -68814,7 +68814,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 1
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -68958,8 +68958,8 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Duran",
-                  "lastNewsDate": 1794766620000,
-                  "proTeamId": 2,
+                  "lastNewsDate": 1796172971000,
+                  "proTeamId": 25,
                   "stats": [
                     {
                       "id": "05null",
@@ -69015,7 +69015,7 @@
                       }
                     }
                   ],
-                  "universeId": 1
+                  "universeId": 2
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -73361,7 +73361,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Suzuki",
                   "lastNewsDate": 1796005387000,
-                  "proTeamId": 0,
+                  "proTeamId": 25,
                   "stats": [
                     {
                       "id": "05null",
@@ -73416,7 +73416,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 2
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -73764,7 +73764,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Garcia Jr.",
-                  "lastNewsDate": 1792600773000,
+                  "lastNewsDate": 1796141795000,
                   "proTeamId": 10,
                   "stats": [
                     {
@@ -75059,7 +75059,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Holmes",
                   "lastNewsDate": 1796073630000,
-                  "proTeamId": 16,
+                  "proTeamId": 19,
                   "stats": [
                     {
                       "id": "05null",
@@ -76110,7 +76110,7 @@
                   "injuryStatus": "OUT",
                   "lastName": "Varsho",
                   "lastNewsDate": 1796074888000,
-                  "proTeamId": 0,
+                  "proTeamId": 22,
                   "stats": [
                     {
                       "id": "05null",
@@ -76165,7 +76165,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 2
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -76705,7 +76705,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Torres",
                   "lastNewsDate": 1796078869000,
-                  "proTeamId": 0,
+                  "proTeamId": 22,
                   "stats": [
                     {
                       "id": "05null",
@@ -76760,7 +76760,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 2
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -78737,8 +78737,8 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Pivetta",
-                  "lastNewsDate": 1793494004000,
-                  "proTeamId": 0,
+                  "lastNewsDate": 1796178357000,
+                  "proTeamId": 20,
                   "stats": [
                     {
                       "id": "05null",
@@ -78795,7 +78795,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 2
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -80684,7 +80684,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Boyd",
                   "lastNewsDate": 1796075483000,
-                  "proTeamId": 0,
+                  "proTeamId": 30,
                   "stats": [
                     {
                       "id": "05null",
@@ -80741,7 +80741,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 1
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -83716,7 +83716,7 @@
                   "injuryStatus": "ACTIVE",
                   "lastName": "Springs",
                   "lastNewsDate": 1796098594000,
-                  "proTeamId": 0,
+                  "proTeamId": 30,
                   "stats": [
                     {
                       "id": "05null",
@@ -83773,7 +83773,7 @@
                       }
                     }
                   ],
-                  "universeId": 0
+                  "universeId": 1
                 },
                 "rosterLocked": false,
                 "status": "ONTEAM",
@@ -104291,7 +104291,7 @@
                     "starterStatus": "PROBABLE"
                   }
                 },
-                "proTeamId": 0,
+                "proTeamId": 30,
                 "seasonOutlook": "After returning from Tommy John surgery in 2024, Springs was traded from the Rays to the A's last offseason. He went on to pitch a career-high 171 innings in 2025, reaching the 30-start threshold for the first time at 32 years old. The left-hander struggled early on last season, particularly in the first inning, leading the team to experiment with an opener in front of Springs a couple times. His performance improved after some adjustments, though his numbers started to slip again around the middle of August. Nevertheless, in the end, Springs led the A's in ERA, wins and strikeouts among other categories, making him the de facto ace of the pitching staff entering 2026. The swing-and-miss is way down at this stage of his career, but Springs will get a chance to build upon what he showed over the final three months with regular starts for an improving team.",
                 "starterStatusByProGame": {
                   "401814707": "PROBABLE",
@@ -104705,7 +104705,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 1
               },
               "ratings": {
                 "0": {
@@ -109702,7 +109702,7 @@
                 "injured": true,
                 "injuryStatus": "OUT",
                 "lastName": "Devers",
-                "lastNewsDate": 1789334633000,
+                "lastNewsDate": 1796165502000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -132019,7 +132019,7 @@
                     "starterStatus": "PROBABLE"
                   }
                 },
-                "proTeamId": 0,
+                "proTeamId": 25,
                 "seasonOutlook": "Injuries derailed King's 2025, from the shoulder inflammation that cost him nine weeks around midseason, to the left knee inflammation that cost him one month just one start into his return from the former ailment. His raw stuff suffered accordingly (and predictably), though the winter's rest and a strong Cactus League showing could restore his potential as one of the position's top 20. When at his best, King has four offerings that generate at least a 25% whiff rate (four-seamer, changeup, sweeper and slider), and he's one of the better pitchers at suppressing hard contact. Let his March drive your draft decision, but he's at least a worthwhile risk/reward middle rounder.",
                 "starterStatusByProGame": {
                   "401814706": "PROBABLE",
@@ -132440,7 +132440,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 2
               },
               "ratings": {
                 "0": {
@@ -140752,7 +140752,7 @@
                   "percentStarted": 40.39
                 },
                 "proGamePlayerDetail": {},
-                "proTeamId": 0,
+                "proTeamId": 26,
                 "seasonOutlook": "The active career leader in saves (476), Jansen's skills gradually eroded as he progressed through his mid-30s, but the Tigers see enough potential in him at age 38 that they signed him as their presumptive closer. He has saved at least 25 games in each of the past 13 uninterrupted MLB seasons, but 2025 saw him register career worsts in strikeout rate (24.4%), Statcast expected ERA (3.74) and hard-hit rate allowed (44.6%). Jansen is a role-driven, middle-of-your-staff type for fantasy purposes, the promise of save chances in Detroit buoying his value -- so long as he pitches effectively enough to keep the job.",
                 "starterStatusByProGame": {},
                 "stats": [
@@ -141152,7 +141152,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 2
               },
               "ratings": {
                 "0": {
@@ -158303,7 +158303,7 @@
                     "starterStatus": "PROBABLE"
                   }
                 },
-                "proTeamId": 0,
+                "proTeamId": 13,
                 "seasonOutlook": "Imanaga is back with the Cubs for 2026 despite the team declining his three-year club option, since the club still tagged him with the qualifying offer, which ultimately led to the pitcher accepting it to re-prove his market viability next offseason. Imanaga had a hamstring injury in early May which kept him off the mound for six weeks. He made 20 starts before September and recorded eight wins with a 3.08 ERA, and 0.93 WHIP. However, his final five starts in September included a 6.51 ERA with velocity decline and 10 homers allowed in just 27.1 innings of work. Despite the decent overall numbers, his strikeout numbers dropped significantly to 7.3 K/9. The motivation is there for a great 2026, but are the skills?",
                 "starterStatusByProGame": {
                   "401814732": "PROBABLE",
@@ -158770,7 +158770,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 1
               },
               "ratings": {
                 "0": {
@@ -162508,7 +162508,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Duran",
-                "lastNewsDate": 1794766620000,
+                "lastNewsDate": 1796172971000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -162517,7 +162517,7 @@
                   "percentStarted": 49.27
                 },
                 "proGamePlayerDetail": {},
-                "proTeamId": 2,
+                "proTeamId": 25,
                 "seasonOutlook": "Duran saw a decline in most areas in 2025 after his first All-Star season the year prior, losing nearly 30 points in batting average along with five homers and 10 steals from his 2024 totals. The outfielder still compiled valuable numbers with 16 HR and 24 SB across 157 regular-season games with the Red Sox while once again leading the American League in triples with 13. He also reached 40 doubles for the second consecutive year, with only Bobby Witt having more two-baggers over the last two seasons. Duran can fly, and his ability to take the extra base boosts his slugging percentage. The right-field dimensions at Fenway Park help the lefty hitter as well, though there have been rumors that Duran could eventually be traded. Even with the drop in performance and lingering uncertainty surrounding his future in Boston, Duran will remain a coveted piece in fantasy.",
                 "starterStatusByProGame": {},
                 "stats": [
@@ -162951,7 +162951,7 @@
                     }
                   }
                 ],
-                "universeId": 1
+                "universeId": 2
               },
               "ratings": {
                 "0": {
@@ -178603,7 +178603,7 @@
                     "starterStatus": "PROBABLE"
                   }
                 },
-                "proTeamId": 0,
+                "proTeamId": 30,
                 "starterStatusByProGame": {
                   "401814698": "PROBABLE",
                   "401814770": "PROBABLE",
@@ -179014,7 +179014,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 1
               },
               "ratings": {
                 "0": {
@@ -188114,7 +188114,7 @@
                   "percentStarted": 72.53
                 },
                 "proGamePlayerDetail": {},
-                "proTeamId": 0,
+                "proTeamId": 25,
                 "seasonOutlook": "The Cubs entered the season with an organizational focus on pulling more flyballs, and Suzuki set the tone by increasing his pull rate while maintaining an above-average flyball rate. The approach yielded new career highs with the Cubs in ISO and home runs. That power jump came with a 38-point drop in batting average, though his xBA was only three points lower than the prior season. His strikeout rate ticked down slightly but remained well above league average. Most notably, Suzuki appeared in 151 games, marking his first season since coming over in which he avoided the IL entirely. Often, a year after a major adjustment is used to recalibrate, but Suzuki would be best served sticking with the same approach and hoping his batting average moves closer to his expected mark.",
                 "starterStatusByProGame": {},
                 "stats": [
@@ -188503,7 +188503,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 2
               },
               "ratings": {
                 "0": {
@@ -194867,7 +194867,7 @@
                     "starterStatus": "PROBABLE"
                   }
                 },
-                "proTeamId": 16,
+                "proTeamId": 19,
                 "seasonOutlook": "After a three-year run as the Yankees' closer and seven years in MLB as a reliever, Holmes signed with the Mets as a starter in December of 2024 and held his own last season in his first year as a full-time starter. The right-hander had his workload managed down the stretch but finished 2025 with a 3.53 ERA, 1.30 WHIP and 129:66 K:BB across 165.2 innings (33 appearances). His move to the rotation predictably resulted in reduction in velocity and strikeouts, but Holmes was able to mostly offset that by being one of the most prolific groundball starters in baseball (55.9 percent groundball rate). A 7.0 K/9 certainly lowers Holmes' upside, but he'll still have a fair amount of fantasy value if he can replicate his run prevention from 2025.",
                 "starterStatusByProGame": {
                   "401814744": "PROBABLE",
@@ -195925,7 +195925,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Garcia Jr.",
-                "lastNewsDate": 1792600773000,
+                "lastNewsDate": 1796141795000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -207051,7 +207051,7 @@
                   "percentStarted": 32.84
                 },
                 "proGamePlayerDetail": {},
-                "proTeamId": 0,
+                "proTeamId": 22,
                 "seasonOutlook": "Torres enjoyed a resurgent campaign in his first season with Detroit, making his first All-Star team since 2019, though he regressed hard in the second half with a .659 OPS compared to an .812 OPS before the break. After the Tigers were eliminated from the postseason, Torres underwent sports hernia surgery. He was cleared for full activity in December. Despite the late slide, the Tigers extended him the qualifying offer for 2026, which Torres accepted. With that, the 29-year-old will return to second base and presumably to the top third of the order after batting almost exclusively first or second under manager A.J. Hinch last season. While Torres does not pack the power or speed to be especially exciting for fantasy purposes, he does enough to be worthwhile in most formats.",
                 "starterStatusByProGame": {},
                 "stats": [
@@ -207434,7 +207434,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 2
               },
               "ratings": {
                 "0": {
@@ -208022,7 +208022,7 @@
                   "percentStarted": 4.26
                 },
                 "proGamePlayerDetail": {},
-                "proTeamId": 0,
+                "proTeamId": 22,
                 "starterStatusByProGame": {},
                 "stats": [
                   {
@@ -208404,7 +208404,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 2
               },
               "ratings": {
                 "0": {
@@ -218150,7 +218150,7 @@
                     "starterStatus": "PROBABLE"
                   }
                 },
-                "proTeamId": 0,
+                "proTeamId": 6,
                 "seasonOutlook": "Two-pitch guys are supposed to be relievers and not starters, but Gausman never got that message as he continues to ride his heavy fastball-splitter approach to continued success as a major-league starter. Gausman's 2025 saw him work a career high in regular-season innings along with another 30 stressful postseason innings which might be a cause for concern heading into 2026 (see Zac Gallen from 2023 to 2024). Over the past five seasons, Gausman is one of just three pitchers with at least 1000 strikeouts and is tied for second in games started while also being second in innings pitched. Everything looks good for his skills, but workhorses eventually stop being workhorses, so proceed with a degree of caution.",
                 "starterStatusByProGame": {
                   "401814688": "PROBABLE",
@@ -218572,7 +218572,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 1
               },
               "ratings": {
                 "0": {
@@ -220255,7 +220255,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Pivetta",
-                "lastNewsDate": 1793494004000,
+                "lastNewsDate": 1796178357000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -220297,7 +220297,7 @@
                     "starterStatus": "PROBABLE"
                   }
                 },
-                "proTeamId": 0,
+                "proTeamId": 20,
                 "seasonOutlook": "After eight mediocre seasons between Philadelphia and Boston, Pivetta broke out in his first year with San Diego in 2025, going 13-5 with a 2.87 ERA and 0.99 WHIP across a career-high 181.2 innings during the regular season. Not only had Pivetta never posted an ERA under 3.00 prior to last year, he hadn't posted a mark under 4.00. A flyball pitcher, Pivetta has often struggled with homers, but he cut his home-run rate way down and was especially stingy with the long ball at home in Petco Park. Although he hadn't enjoyed a high level of success prior to 2025, Pivetta often tantalized with his strikeout rates. The late bloomer will continue to take the ball every fifth day for the Padres, and expectations should be heightened but realistic.",
                 "starterStatusByProGame": {
                   "401814701": "PROBABLE",
@@ -220692,7 +220692,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 2
               },
               "ratings": {
                 "0": {
@@ -228549,7 +228549,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Soroka",
-                "lastNewsDate": 1793406415000,
+                "lastNewsDate": 1796169919000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
@@ -228643,7 +228643,7 @@
                     "starterStatus": "PROBABLE"
                   }
                 },
-                "proTeamId": 29,
+                "proTeamId": 8,
                 "starterStatusByProGame": {
                   "401814747": "PROBABLE",
                   "401814808": "PROBABLE",
@@ -242009,7 +242009,7 @@
                   "percentStarted": 57.24
                 },
                 "proGamePlayerDetail": {},
-                "proTeamId": 0,
+                "proTeamId": 10,
                 "seasonOutlook": "A throwback type thanks to his elite-contact, batting average-but-minimal-pop hitting style, Arraez was a relative disappointment in 2025. He fell 12 points short of what would’ve been a fourth consecutive National League batting title, and the Padres struggled to find defensive positions at which to slot him due to his deficiencies in that regard. Teams might’ve seen similar issues with Arraez when considering him as a free-agent target, though the Giants ultimately saw enough in him to make him their everyday second baseman and probable No. 2 hitter. He’ll remain an underrated points league pick in that role, perhaps even from within the top 100 tier, while stabilizing roto teams’ batting averages.",
                 "starterStatusByProGame": {},
                 "stats": [
@@ -242404,7 +242404,7 @@
                     }
                   }
                 ],
-                "universeId": 0
+                "universeId": 1
               },
               "ratings": {
                 "0": {
@@ -251604,7 +251604,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Miller",
-                "lastNewsDate": 1791406411000,
+                "lastNewsDate": 1796138522000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
