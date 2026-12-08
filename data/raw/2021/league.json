@@ -49668,6 +49668,7 @@
       "playoffSeedingRule": "H2H_RECORD",
       "playoffSeedingRuleBy": 0,
       "playoffTeamCount": 6,
+      "proSeasonType": "REGULAR",
       "variablePlayoffMatchupPeriodLength": false
     },
     "scoringSettings": {
@@ -49817,7 +49818,7 @@
     "requestedMatchupPeriodId": 22,
     "standingsUpdateDate": 1759050451534,
     "teamsJoined": 12,
-    "transactionScoringPeriod": 187,
+    "transactionScoringPeriod": 196,
     "waiverLastExecutionDate": 1759218266122,
     "waiverProcessStatus": {
       "2025-03-28T08:25:13.805+00:00": 8,

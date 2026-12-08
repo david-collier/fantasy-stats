@@ -86997,6 +86997,7 @@
       "playoffSeedingRule": "H2H_RECORD",
       "playoffSeedingRuleBy": 0,
       "playoffTeamCount": 6,
+      "proSeasonType": "REGULAR",
       "variablePlayoffMatchupPeriodLength": false
     },
     "scoringSettings": {
