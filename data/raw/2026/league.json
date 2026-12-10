@@ -54516,10 +54516,10 @@
                     "11": 50
                   },
                   "id": 29630,
-                  "injured": false,
-                  "injuryStatus": "ACTIVE",
+                  "injured": true,
+                  "injuryStatus": "OUT",
                   "lastName": "Jansen",
-                  "lastNewsDate": 1796016959000,
+                  "lastNewsDate": 1796919898000,
                   "proTeamId": 26,
                   "stats": [
                     {
@@ -140741,10 +140741,10 @@
                   "11": 50
                 },
                 "id": 29630,
-                "injured": false,
-                "injuryStatus": "ACTIVE",
+                "injured": true,
+                "injuryStatus": "OUT",
                 "lastName": "Jansen",
-                "lastNewsDate": 1796016959000,
+                "lastNewsDate": 1796919898000,
                 "ownership": {
                   "auctionValueAverage": 0,
                   "averageDraftPosition": 260,
